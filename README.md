@@ -20,6 +20,23 @@ I work on multi-objective evolutionary optimisation and high-performance computi
 
 NLP repositories are on my second account, [scander91](https://github.com/scander91).
 
+## Sudanese dialect resources
+
+Datasets and models for the low-resource Sudanese dialect, curated with Dr. Howida Ali Abdalgader (Sudan University of Science and Technology). Details: [mohammed-abdalsalam-pg.github.io/data](https://mohammed-abdalsalam-pg.github.io/data/).
+
+| Resource | What it is | Availability |
+|---|---|---|
+| Sudanese dialect corpus | 6,755,955 sentences from X (Twitter) and Telegram, 2015–2020 and 2023–2025; builds on the text collected for SudaBERT (Elgezouli, Elmadani and Saeed, 2021), extended with text we collected from different platforms. | On request for research; listing in [Masader](https://arbml.github.io/masader/search?name=sudan) planned |
+| [Sudanese dialect hate-speech dataset](https://github.com/scander91/sudanese-hate-speech-detection/tree/main/data/ids) | 40,000 sentences labelled hate, offensive or neutral. | Public: record identifiers, splits and labels |
+| Sudanese dialect sentiment dataset | 13,293 Google Play reviews of banking, telecom and transport apps. | On request |
+| SudaBERT-v2 | SudaBERT further pre-trained on 452,410 Telegram sentences from 2023–2025. | Release on Hugging Face planned |
+
+These resources and their code are on my NLP account, [scander91](https://github.com/scander91).
+
+## Open-source LaTeX template
+
+[SUST LaTeX Thesis Template](https://github.com/MOHAMMED-ABDALSALAM-PG/sust-latex-thesis-template): BSc, MSc and PhD theses at Sudan University of Science and Technology, with Arabic support (LuaLaTeX, Overleaf-ready, MIT License).
+
 ## Publications
 
 13 peer-reviewed papers (12 journal articles, 1 conference paper) and 2 accepted papers on Sudanese Arabic NLP. Full list with DOIs and summaries: [mohammed-abdalsalam-pg.github.io/publications](https://mohammed-abdalsalam-pg.github.io/publications/).
