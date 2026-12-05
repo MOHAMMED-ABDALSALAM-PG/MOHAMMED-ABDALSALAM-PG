@@ -22,7 +22,7 @@ NLP repositories are on my second account, [scander91](https://github.com/scande
 
 ## Sudanese dialect resources
 
-Datasets and models for the low-resource Sudanese dialect, curated with Dr. Howida Ali Abdalgader (Sudan University of Science and Technology). Details: [mohammed-abdalsalam-pg.github.io/data](https://mohammed-abdalsalam-pg.github.io/data/).
+Datasets and models for the low-resource Sudanese dialect, curated with **Dr. Howida Ali Abdalgader** (Associate Professor, Sudan University of Science and Technology). Details: [mohammed-abdalsalam-pg.github.io/data](https://mohammed-abdalsalam-pg.github.io/data/).
 
 | Resource | What it is | Availability |
 |---|---|---|
